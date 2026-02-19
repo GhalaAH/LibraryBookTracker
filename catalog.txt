@@ -1,0 +1,6 @@
+AlQuranBasics:Ahmed Ali:9781234567890:5
+ArabicGrammar:Sara Abdullah:9781234567893:2
+ArabicPoems:AmiraYoussef:9781234567899:2
+DuplicateBook:Mohammed Saleh:9781234567890:1
+FiqhLessons:Fatima Hassan:9781234567891:3
+IslamicHistory:Omar Khalid:9781234567892:4

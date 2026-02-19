@@ -1,0 +1,60 @@
+(2026-02-20T01:52:53.493661500)
+INVALID INPUT: "HadithStudies::9781234567894:1"
+MalformedBookEntryException: Author is empty.
+
+(2026-02-20T01:52:53.505186700)
+INVALID INPUT: "TafsirJuz:Layla Ahmad:9781234:3"
+InvalidISBNException: ISBN must be exactly 13 digits.
+
+(2026-02-20T01:52:53.505186700)
+INVALID INPUT: "SiraProphet:Khalid Youssef:9781234567896:-2"
+MalformedBookEntryException: Copies must be positive.
+
+(2026-02-20T02:00:51.067363100)
+INVALID INPUT: "HadithStudies::9781234567894:1"
+MalformedBookEntryException: Author is empty.
+
+(2026-02-20T02:00:51.077366600)
+INVALID INPUT: "TafsirJuz:Layla Ahmad:9781234:3"
+InvalidISBNException: ISBN must be exactly 13 digits.
+
+(2026-02-20T02:00:51.078361100)
+INVALID INPUT: "SiraProphet:Khalid Youssef:9781234567896:-2"
+MalformedBookEntryException: Copies must be positive.
+
+(2026-02-20T02:06:51.047556)
+INVALID INPUT: "HadithStudies::9781234567894:1"
+MalformedBookEntryException: Author is empty.
+
+(2026-02-20T02:06:51.058549200)
+INVALID INPUT: "TafsirJuz:Layla Ahmad:9781234:3"
+InvalidISBNException: ISBN must be exactly 13 digits.
+
+(2026-02-20T02:06:51.058549200)
+INVALID INPUT: "SiraProphet:Khalid Youssef:9781234567896:-2"
+MalformedBookEntryException: Copies must be positive.
+
+(2026-02-20T02:07:04.888890200)
+INVALID INPUT: "HadithStudies::9781234567894:1"
+MalformedBookEntryException: Author is empty.
+
+(2026-02-20T02:07:04.899667800)
+INVALID INPUT: "TafsirJuz:Layla Ahmad:9781234:3"
+InvalidISBNException: ISBN must be exactly 13 digits.
+
+(2026-02-20T02:07:04.900674200)
+INVALID INPUT: "SiraProphet:Khalid Youssef:9781234567896:-2"
+MalformedBookEntryException: Copies must be positive.
+
+(2026-02-20T02:08:27.804366800)
+INVALID INPUT: "HadithStudies::9781234567894:1"
+MalformedBookEntryException: Author is empty.
+
+(2026-02-20T02:08:27.815608)
+INVALID INPUT: "TafsirJuz:Layla Ahmad:9781234:3"
+InvalidISBNException: ISBN must be exactly 13 digits.
+
+(2026-02-20T02:08:27.815608)
+INVALID INPUT: "SiraProphet:Khalid Youssef:9781234567896:-2"
+MalformedBookEntryException: Copies must be positive.
+
